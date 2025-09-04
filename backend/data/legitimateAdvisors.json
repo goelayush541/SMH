@@ -1,0 +1,23 @@
+[
+  {
+    "name": "ABC Investment Advisors",
+    "registrationId": "INA000000001",
+    "valid": true,
+    "contact": "contact@abcadvisors.com",
+    "website": "https://www.abcadvisors.com"
+  },
+  {
+    "name": "XYZ Wealth Management",
+    "registrationId": "INA000000002",
+    "valid": true,
+    "contact": "info@xyzwealth.com",
+    "website": "https://www.xyzwealth.com"
+  },
+  {
+    "name": "Secure Investments Ltd",
+    "registrationId": "INA000000003",
+    "valid": true,
+    "contact": "support@secureinvest.com",
+    "website": "https://www.secureinvest.com"
+  }
+]

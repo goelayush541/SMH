@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Reliance Securities",
+    "registrationId": "INB000000001",
+    "valid": true,
+    "contact": "help@reliancesecurities.com",
+    "website": "https://www.reliancesecurities.com"
+  },
+  {
+    "name": "ICICI Direct",
+    "registrationId": "INB000000002",
+    "valid": true,
+    "contact": "support@icicidirect.com",
+    "website": "https://www.icicidirect.com"
+  },
+  {
+    "name": "HDFC Securities",
+    "registrationId": "INB000000003",
+    "valid": true,
+    "contact": "service@hdfcsec.com",
+    "website": "https://www.hdfcsec.com"
+  }
+]
